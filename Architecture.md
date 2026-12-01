@@ -1,5 +1,3 @@
-# Architecture
-
 How Crab.ai is put together: the pieces, who talks to whom, and what happens
 from the first request to a saved recording and an AI answer.
 
